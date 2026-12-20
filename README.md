@@ -1,0 +1,2 @@
+# AutoClicker
+AutoClicker for Android
