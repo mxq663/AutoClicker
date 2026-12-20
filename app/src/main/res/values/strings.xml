@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">连点器</string>
+    <string name="accessibility_description">在指定屏幕坐标按设定频率模拟点击，用于游戏等场景</string>
+    <string name="status_hint">权限状态</string>
+    <string name="open_accessibility">1. 开启无障碍服务</string>
+    <string name="open_overlay">2. 授予悬浮窗权限</string>
+    <string name="config_title">点击参数</string>
+    <string name="label_x">X坐标</string>
+    <string name="label_y">Y坐标</string>
+    <string name="label_freq">频率(次/秒)</string>
+    <string name="label_duration">按下时长(ms)</string>
+    <string name="save_config">保存配置</string>
+    <string name="start_floating">启动悬浮控制面板</string>
+    <string name="usage_hint">用法：先开启无障碍与悬浮窗权限，再点“拾取坐标”在屏幕上点一下，设定频率后开始。悬浮面板可拖动。</string>
+</resources>
